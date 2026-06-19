@@ -2,17 +2,17 @@
 import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Navbar from "./Components/Navbar";
-import Home from "./Pages/Home";
-import About from "./Pages/About";
-import Contact from "./Pages/Contact";
-import Destinations from "./Pages/Destinations";
-import Booking from "./Pages/Booking";
-import Packages from "./Pages/Packages";
-import Domestic from "./Pages/Domestic";
-import International from "./Pages/International";
-import Adventure from "./Pages/Adventure";
-import Profile from "./Pages/Profile";
+import Navbar from "./Navbar";
+import Home from "./Home";
+import About from "./About";
+import Contact from "./Contact";
+import Destinations from "./Destinations";
+import Booking from "./Booking";
+import Packages from "./Packages";
+import Domestic from "./Domestic";
+import International from "./International";
+import Adventure from "./Adventure";
+import Profile from "./Profile";
 
 function App() {
   return (
